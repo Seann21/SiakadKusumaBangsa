@@ -1,10 +1,9 @@
 @extends('layouts.app')
-@section('page', 'Login Authentication')
+@section('page', 'Login Siakad')
 @section('content')
 <div class="card-body login-card-body">
-  <p class="login-box-msg text-uppercase text-info">Silahkan Login terlebih dahulu!</p>
-<br><center><p class="text-primary text-md badge">Login = admin@admin.com</p></center>
-<br><center><p class="text-primary text-md badge">Password = admin123</p></center>
+  <p class="login-box-msg text-uppercase font-weight-bold text-info mb-4">Silahkan Login terlebih dahulu!</p>
+
 
   <form action="{{ route('login') }}" method="post">
     @csrf

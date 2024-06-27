@@ -1,6 +1,6 @@
     <footer class="main-footer">
         <marquee>
-            <strong>Copyright &copy; <script>document.write(new Date().getFullYear());</script> &diams; <a href="#">SMKN 1 Bangsa</a></strong> |   <a href='https://github.com/Seann21' title='HsCode' target='_blank'>Hs Code</a>
+            <strong>Copyright &copy; <script>document.write(new Date().getFullYear());</script> &diams; <a href="#">SMK Kusuma Bangsa</a></strong> |   <a href='#' title='HsCode' target='_blank'>Seann</a>
             
         </marquee>
     </footer>
