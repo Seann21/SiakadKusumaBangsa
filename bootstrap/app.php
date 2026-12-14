@@ -1,5 +1,7 @@
 <?php
 
+error_reporting(E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED);
+
 /*
 |--------------------------------------------------------------------------
 | Create The Application
@@ -51,5 +53,12 @@ $app->singleton(
 | from the actual running of the application and sending responses.
 |
 */
+
+$app->afterBootstrapping(
+    Illuminate\Foundation\Bootstrap\HandleExceptions::class,
+    function () {
+        error_reporting(E_ALL & ~E_DEPRECATED & ~E_USER_DEPRECATED);
+    }
+);
 
 return $app;
